@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "ibkr-mcp"
+name = "iflow-mcp_xiao81-ibkr-mcp-server"
 version = "0.1.0"
 description = "Interactive Brokers MCP Server for TWS API"
 readme = "README.md"

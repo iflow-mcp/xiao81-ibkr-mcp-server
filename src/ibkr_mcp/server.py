@@ -305,3 +305,10 @@ Use the portfolio://current resource to see if I have positions in these symbols
 if __name__ == "__main__":
     # FastMCP handles the server setup automatically
     mcp.run() 
+
+def run():
+    """Entry point for the MCP server."""
+    mcp.run()
+
+if __name__ == "__main__":
+    run()
